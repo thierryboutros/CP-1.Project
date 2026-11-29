@@ -2,7 +2,7 @@ class MenuItem:
 
     def __init__(self, code, name, price, available_qty):
         self.code = str(code).strip()
-        self.name = str(name).strip()
+        self.name = str(name).strip().lower()
         self.price = price
         self.available_qty = available_qty
 
